@@ -1,0 +1,42 @@
+TEAM NAME : NEXUS LAB
+
+PROJECT NAME : AI-Based Smart Industrial Energy Management System
+
+**Problem Statement ID:** PS-12  
+**Official Problem Statement:** Industrial Energy Optimisation & Anomaly Detection  
+**Team Name:** NEXUS LAB  
+**Team Size:** 6
+
+## Project Overview
+
+Our project aims to develop an AI-based system to monitor and optimize industrial energy consumption, detect abnormal energy usage, and reduce electricity costs.
+
+## Key Features
+
+- Hourly and daily energy consumption forecasting
+- Detection of unusual energy consumption
+- Idle-time energy wastage detection
+- Load-shifting recommendations based on electricity tariffs
+- Estimated cost savings in Indian Rupees
+- Estimated CO2 emission reduction
+
+## Technology Stack
+
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- Machine Learning
+
+## Team Members
+
+1. Member 1
+2. Member 2
+3. Member 3
+4. Member 4
+5. Member 5
+6. Member 6
+
+## Project Status
+
+Under Development.
